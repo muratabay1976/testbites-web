@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["N28DZK4JN4.com.testbites.testbitesapp"],
+        "components": [
+          {
+            "/": "/invite/*",
+            "comment": "Learner invitation links - opens TestBites app"
+          },
+          {
+            "/": "/reset/*",
+            "comment": "Password reset links"
+          }
+        ]
+      }
+    ]
+  }
+}
